@@ -101,13 +101,13 @@ $$
 
 For a graph with $n$ nodes and $c$ connected components, the expected rank and nullity are:
 
-$$
-\operatorname{rank}(F)=3(n-c)
-$$
+```math
+\mathrm{rank}(F) = 3(n-c)
+```
 
-$$
-\dim(\ker F)=3c.
-$$
+```math
+\dim(\ker(F)) = 3c
+```
 
 For five poses and two connected components, the expected rank is 9, with nullity 6.
 
