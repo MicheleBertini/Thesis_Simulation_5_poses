@@ -331,29 +331,32 @@ Alternatively, if a `requirements.txt` file is provided:
 pip install -r requirements.txt
 ```
 
-### Execution
+## Execution
 
-The numerical experiment is provided as a Jupyter Notebook.
+Install the required dependencies:
 
-Install Jupyter Notebook:
+    pip install -r requirements.txt
 
-```bash
-pip install notebook
-```
+### Python script
 
-Launch Jupyter Notebook from the repository root:
+Run the complete experiment from the terminal:
 
-```bash
-jupyter notebook
-```
+    python SE(2)N=5.py
 
-Open `pose_graph_se2.ipynb` and execute the cells.
+### Jupyter Notebook
 
-The notebook generates synthetic measurements internally.
+Alternatively, launch Jupyter Notebook:
+
+    jupyter notebook
+
+Open `SE(2)N=5.ipynb` and execute all cells.
+
+The notebook also includes saved numerical results
+and visualisations, which can be viewed directly on
+GitHub without executing the code.
+
+All experimental data are generated synthetically.
 No external dataset is required.
-
-Numerical results and diagnostic visualisations are displayed
-directly within the notebook.
 
 ## Applications
 
