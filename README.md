@@ -221,13 +221,9 @@ $$
 
 The experiment examines the symmetrised covariance difference:
 
-$$
-D_m =
-\operatorname{Sym}
-\left(
-\widehat C_m-\operatorname{CRB}_m
-\right).
-$$
+```math
+D_m = \mathrm{Sym}\left(\widehat{C}_m - \mathrm{CRB}_m\right)
+```
 
 Two main diagnostics are considered:
 
