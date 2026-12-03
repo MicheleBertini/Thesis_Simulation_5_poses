@@ -333,48 +333,27 @@ pip install -r requirements.txt
 
 ### Execution
 
-Save the Python source as `pose_graph_se2.py` and run the experiment from the repository root:
+The numerical experiment is provided as a Jupyter Notebook.
+
+Install Jupyter Notebook:
 
 ```bash
-python pose_graph_se2.py
+pip install notebook
 ```
 
-The script generates synthetic measurements internally. No external dataset is required.
+Launch Jupyter Notebook from the repository root:
 
-Numerical results are printed to the terminal, while diagnostic figures are displayed interactively.
-
-Depending on the Matplotlib backend, individual plot windows may need to be closed before execution continues.
-
-The complete Monte Carlo experiment can be computationally expensive.
-
-## Configuration
-
-The following parameters can be modified at the beginning of the Python script:
-
-```python
-RNG_SEED = 7
-
-M_DEMO = 1
-
-M_VALUES = [1, 2, 5, 10, 20, 50, 100, 150]
-
-N_MC = 60
-
-PRINT_PREC = 6
-
-ZERO_EIG_TOL = 1e-9
+```bash
+jupyter notebook
 ```
 
-| Parameter | Description |
-|---|---|
-| `RNG_SEED` | Random seed for reproducibility |
-| `M_DEMO` | Number of measurements per edge in the demonstration |
-| `M_VALUES` | Measurement counts used in Monte Carlo simulations |
-| `N_MC` | Number of Monte Carlo trials per setting |
-| `PRINT_PREC` | Numerical output precision |
-| `ZERO_EIG_TOL` | Tolerance for identifying zero eigenvalues |
+Open `pose_graph_se2.ipynb` and execute the cells.
 
-For a quick exploratory run, reduce the number of measurement settings and Monte Carlo trials. The covariance calculation requires at least ten successful trials per setting.
+The notebook generates synthetic measurements internally.
+No external dataset is required.
+
+Numerical results and diagnostic visualisations are displayed
+directly within the notebook.
 
 ## Applications
 
