@@ -57,10 +57,9 @@ $$
 
 The residual is defined as:
 
-$$
-r_{ij}^{(k)}(T)=
-\operatorname{Log}(H_{ij}^{(k)}T_jT_i^{-1}).
-$$
+```math
+r_{ij}^{(k)}(T) = \log\left(H_{ij}^{(k)} T_j T_i^{-1}\right)
+```
 
 The implemented estimator minimises the weighted log-residual objective:
 
