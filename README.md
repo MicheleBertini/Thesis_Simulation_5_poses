@@ -167,21 +167,23 @@ The procedure consists of:
 
 The full information-based bound is computed using the Moore–Penrose pseudoinverse:
 
-$$
-\operatorname{CRB}_m=(mF_1)^\dagger.
-$$
+```math
+\mathrm{CRB}_m = (mF_1)^\dagger
+```
 
 Let $U$ denote the matrix whose columns span the observable eigenspace. The projected covariance and CRB are:
 
-$$
-C_{\mathrm{obs}}=U^\top C U
-$$
+```math
+C_{\mathrm{obs}} = U^\top C U
+```
 
-$$
-\operatorname{CRB}_{\mathrm{obs}}
-=
-U^\top \operatorname{CRB}_m U.
-$$
+```math
+\mathrm{CRB}_{\mathrm{obs}} = U^\top \mathrm{CRB}_m U
+```
+
+```math
+\mathrm{CRB}_{\mathrm{obs}} = U^\top \mathrm{CRB}_m U
+```
 
 ### Comparison
 
